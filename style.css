@@ -238,7 +238,68 @@ ul {
   color: #94a3b8;
 }
 
+
+
+@media (max-width: 1024px) {
+  .hero {
+    padding-block: 96px;
+  }
+
+  .hero-title {
+    font-size: 36px;
+  }
+
+  .services-section {
+    padding-block: 56px;
+  }
+
+  .services-intro h2 {
+    font-size: 28px;
+  }
+
+  .footer-grid {
+    gap: 24px;
+  }
+}
+
+
 @media (max-width: 768px) {
+  .header-inner {
+    flex-wrap: wrap;
+    padding-block: 12px;
+    gap: 12px;
+  }
+
+  .nav-list {
+    gap: 12px;
+    font-size: 13px;
+    flex-wrap: wrap;
+  }
+
+  .hero {
+    padding-block: 72px;
+  }
+
+  .hero-title {
+    font-size: 28px;
+  }
+
+  .hero-text {
+    font-size: 15px;
+  }
+
+  .services-section {
+    padding-block: 48px;
+  }
+
+  .service-card {
+    padding: 20px;
+  }
+
+  .gallery-section {
+    padding-block: 44px;
+  }
+
   .footer-grid {
     grid-template-columns: 1fr;
     gap: 24px;
